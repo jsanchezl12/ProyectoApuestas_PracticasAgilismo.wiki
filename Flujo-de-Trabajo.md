@@ -1,0 +1,7 @@
+
+# **Flujo de Trabajo**
+
+1. [Semana 5](https://github.com/MISW-4101-Practicas/MISW4101-202211-Grupo062/wiki/Flujo-de-trabajo-Semana-5)
+2. [Semana 6](https://github.com/MISW-4101-Practicas/MISW4101-202211-Grupo062/wiki/Flujo-de-Trabajo-Semana-6)
+3. [Semana 7](https://github.com/MISW-4101-Practicas/MISW4101-202211-Grupo062/wiki/Flujo-de-Trabajo-Semana-7)
+4. [Opcionales](https://github.com/MISW-4101-Practicas/MISW4101-202211-Grupo062/wiki/Flujo-de-Trabajo-Opcional)
