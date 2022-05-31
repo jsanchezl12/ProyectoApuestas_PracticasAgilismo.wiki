@@ -16,4 +16,4 @@
 -------------------
 #### Flujo de Trabajo
 * [Flujo](https://github.com/MISW-4101-Practicas/MISW4101-202211-Grupo062/wiki/Flujo-de-Trabajo)
-* [Analisis Daki](https://github.com/MISW-4101-Practicas/MISW4101-202211-Grupo062/wiki/ANALISIS-DAKI---GRUPO-62)
+* [Analisis Daki](https://github.com/jsanchezl12/ProyectoApuestas_PracticasAgilismo/wiki/ANALISIS-DAKI---GRUPO-62)
