@@ -4,7 +4,7 @@
 
 | Nombre| Ubicacion (url/directorio) | Proposito|
 |-------|----------------------------|----------|
-|MISW4101-202211-Grupo062 (V4.0)|[URL](https://github.com/MISW-4101-Practicas/MISW4101-202211-Grupo062)| Tener un repositorio centralizado|
+|MISW4101-202211-Grupo062 (V4.0)|[URL](https://github.com/jsanchezl12/ProyectoApuestas_PracticasAgilismo)| Tener un repositorio centralizado|
 
 **Ramas**
 |Nombre rama| Proposito|
