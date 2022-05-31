@@ -1,7 +1,7 @@
 #### MODELO CONCEPTUAL
 * [Modelo Conceptual Juan Sebastian](Modelo-Conceptual-Juan-Sebastian)
 * [Modelo Conceptual John Jairo](Modelo-Conceptual-John-Jairo)
-* [Modelo Conceptual Unificado](https://github.com/MISW-4101-Practicas/MISW4101-202211-Grupo062/wiki/Modelo-Conceptual-Unificado)
+* [Modelo Conceptual Unificado](https://github.com/jsanchezl12/ProyectoApuestas_PracticasAgilismo/wiki/Modelo-Conceptual-Unificado)
 --------------------
 #### HISTORIAS DE USUARIO
 * [HU de Juan Sebastian](HU-de-Juan-Sebastian)
