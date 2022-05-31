@@ -1,4 +1,4 @@
-[Menu Flujos de Trabajo](https://github.com/MISW-4101-Practicas/MISW4101-202211-Grupo062/wiki/Flujo-de-Trabajo)
+[Menu Flujos de Trabajo](https://github.com/jsanchezl12/ProyectoApuestas_PracticasAgilismo/wiki/Flujo-de-Trabajo)
 ---------
 **Repositorios**
 
